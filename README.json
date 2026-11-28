@@ -18,10 +18,10 @@
                 "language": "TeX",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-11-27T17:27:39Z",
-                "open_issues": 213,
+                "open_issues": 217,
                 "owner": "riscv",
                 "repo": "riscv-isa-manual",
-                "stars": 4902,
+                "stars": 4904,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -203,7 +203,7 @@
                 "open_issues": 12,
                 "owner": "ionescu007",
                 "repo": "SimpleVisor",
-                "stars": 2024,
+                "stars": 2025,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:45:06.092Z"
@@ -250,7 +250,7 @@
                 "open_issues": 27,
                 "owner": "wbenny",
                 "repo": "hvpp",
-                "stars": 1378,
+                "stars": 1379,
                 "topics": [
                   "ept",
                   "hypervisor",
@@ -791,7 +791,7 @@
                 "open_issues": 166,
                 "owner": "firecracker-microvm",
                 "repo": "firecracker",
-                "stars": 38256,
+                "stars": 38258,
                 "topics": [
                   "containers",
                   "minimalist",
@@ -818,11 +818,11 @@
                 "id": 184341774,
                 "language": "Rust",
                 "license": null,
-                "last_commit": "2026-11-28T00:11:52Z",
-                "open_issues": 203,
+                "last_commit": "2026-11-28T11:19:58Z",
+                "open_issues": 201,
                 "owner": "cloud-hypervisor",
                 "repo": "cloud-hypervisor",
-                "stars": 6592,
+                "stars": 6594,
                 "topics": [
                   "cloud-workloads",
                   "kvm",
@@ -1054,11 +1054,11 @@
                 "id": 233099706,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T11:11:54Z",
-                "open_issues": 54,
+                "last_commit": "2026-11-28T13:13:49Z",
+                "open_issues": 53,
                 "owner": "bao-project",
                 "repo": "bao-hypervisor",
-                "stars": 608,
+                "stars": 609,
                 "topics": [
                   "arm",
                   "armv8",
@@ -1098,7 +1098,7 @@
                 "open_issues": 1,
                 "owner": "udosteinberg",
                 "repo": "NOVA",
-                "stars": 481,
+                "stars": 482,
                 "topics": [
                   "aarch64",
                   "cplusplus",
@@ -1290,11 +1290,11 @@
                 "id": 131212638,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T22:26:50Z",
-                "open_issues": 1196,
+                "last_commit": "2026-11-28T21:36:25Z",
+                "open_issues": 1210,
                 "owner": "gvisor",
                 "repo": "gvisor",
-                "stars": 20143,
+                "stars": 20149,
                 "topics": [
                   "cncf",
                   "containers",
@@ -1321,10 +1321,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T23:59:54Z",
-                "open_issues": 1225,
+                "open_issues": 1223,
                 "owner": "kata-containers",
                 "repo": "kata-containers",
-                "stars": 9233,
+                "stars": 9234,
                 "topics": [
                   "containers",
                   "cri",
@@ -1359,7 +1359,7 @@
                 "open_issues": 124,
                 "owner": "libkrun",
                 "repo": "libkrun",
-                "stars": 2966,
+                "stars": 2968,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -1376,8 +1376,8 @@
                 "id": 1157363463,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T17:55:47Z",
-                "open_issues": 11,
+                "last_commit": "2026-11-28T17:14:00Z",
+                "open_issues": 8,
                 "owner": "stacklok",
                 "repo": "go-microvm",
                 "stars": 35,
@@ -1777,7 +1777,7 @@
                 "open_issues": 0,
                 "owner": "NotRequiem",
                 "repo": "VMAware",
-                "stars": 1526,
+                "stars": 1528,
                 "topics": [
                   "anti",
                   "anti-vm",
@@ -1830,7 +1830,7 @@
             "open_issues": 0,
             "owner": "Corsinvest",
             "repo": "awesome-proxmox-ve",
-            "stars": 1173,
+            "stars": 1174,
             "topics": [
               "article",
               "awesome",
@@ -1931,7 +1931,7 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T05:57:31Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "bpradipt",
             "repo": "awesome-confidential-computing",
             "stars": 36,
@@ -1944,7 +1944,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:16:12.675Z",
+    "last_updated": "2026-11-28T22:37:34.607Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of resources about Virtualization",
@@ -1956,7 +1956,7 @@
       "open_issues": 9,
       "owner": "Wenzel",
       "repo": "awesome-virtualization",
-      "stars": 1992,
+      "stars": 1991,
       "topics": [
         "hypervisor",
         "virtual-machine",
