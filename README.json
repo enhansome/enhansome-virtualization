@@ -17,11 +17,11 @@
                 "id": 80689539,
                 "language": "TeX",
                 "license": "CC-BY-4.0",
-                "last_commit": "2026-11-27T17:27:39Z",
-                "open_issues": 217,
+                "last_commit": "2026-11-29T09:44:49Z",
+                "open_issues": 204,
                 "owner": "riscv",
                 "repo": "riscv-isa-manual",
-                "stars": 4904,
+                "stars": 4906,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -788,10 +788,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T11:35:00Z",
-                "open_issues": 166,
+                "open_issues": 169,
                 "owner": "firecracker-microvm",
                 "repo": "firecracker",
-                "stars": 38258,
+                "stars": 38280,
                 "topics": [
                   "containers",
                   "minimalist",
@@ -819,10 +819,10 @@
                 "language": "Rust",
                 "license": null,
                 "last_commit": "2026-11-28T11:19:58Z",
-                "open_issues": 201,
+                "open_issues": 203,
                 "owner": "cloud-hypervisor",
                 "repo": "cloud-hypervisor",
-                "stars": 6594,
+                "stars": 6597,
                 "topics": [
                   "cloud-workloads",
                   "kvm",
@@ -865,11 +865,11 @@
                 "id": 765938063,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:52:34Z",
-                "open_issues": 420,
+                "last_commit": "2026-11-29T09:09:45Z",
+                "open_issues": 422,
                 "owner": "microsoft",
                 "repo": "openvmm",
-                "stars": 1984,
+                "stars": 1986,
                 "topics": [
                   "confidential-computing",
                   "rust",
@@ -948,7 +948,7 @@
                 "open_issues": 2,
                 "owner": "google",
                 "repo": "crosvm",
-                "stars": 1371,
+                "stars": 1372,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -969,7 +969,7 @@
                 "open_issues": 357,
                 "owner": "projectacrn",
                 "repo": "acrn-hypervisor",
-                "stars": 1301,
+                "stars": 1300,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -1290,11 +1290,11 @@
                 "id": 131212638,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:36:25Z",
-                "open_issues": 1210,
+                "last_commit": "2026-11-29T20:28:17Z",
+                "open_issues": 1213,
                 "owner": "gvisor",
                 "repo": "gvisor",
-                "stars": 20149,
+                "stars": 20156,
                 "topics": [
                   "cncf",
                   "containers",
@@ -1321,10 +1321,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T23:59:54Z",
-                "open_issues": 1223,
+                "open_issues": 1230,
                 "owner": "kata-containers",
                 "repo": "kata-containers",
-                "stars": 9234,
+                "stars": 9239,
                 "topics": [
                   "containers",
                   "cri",
@@ -1359,7 +1359,7 @@
                 "open_issues": 124,
                 "owner": "libkrun",
                 "repo": "libkrun",
-                "stars": 2968,
+                "stars": 2974,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -1414,7 +1414,7 @@
                 "open_issues": 35,
                 "owner": "HyperDbg",
                 "repo": "HyperDbg",
-                "stars": 4235,
+                "stars": 4234,
                 "topics": [
                   "anti-debug",
                   "anti-debugging",
@@ -1744,7 +1744,7 @@
                 "open_issues": 42,
                 "owner": "ayoubfaouzi",
                 "repo": "al-khaser",
-                "stars": 7203,
+                "stars": 7201,
                 "topics": [
                   "anti-analysis",
                   "anti-debugging",
@@ -1777,7 +1777,7 @@
                 "open_issues": 0,
                 "owner": "NotRequiem",
                 "repo": "VMAware",
-                "stars": 1528,
+                "stars": 1531,
                 "topics": [
                   "anti",
                   "anti-vm",
@@ -1826,11 +1826,11 @@
             "id": 237597984,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-22T10:17:50Z",
+            "last_commit": "2026-11-29T17:52:19Z",
             "open_issues": 0,
             "owner": "Corsinvest",
             "repo": "awesome-proxmox-ve",
-            "stars": 1174,
+            "stars": 1175,
             "topics": [
               "article",
               "awesome",
@@ -1887,7 +1887,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-27T13:24:12Z",
-            "open_issues": 6,
+            "open_issues": 7,
             "owner": "restyler",
             "repo": "awesome-sandbox",
             "stars": 620,
@@ -1944,7 +1944,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:37:34.607Z",
+    "last_updated": "2026-11-29T22:55:23.331Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of resources about Virtualization",
