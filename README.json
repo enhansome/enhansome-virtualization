@@ -17,11 +17,11 @@
                 "id": 80689539,
                 "language": "TeX",
                 "license": "CC-BY-4.0",
-                "last_commit": "2026-11-29T09:44:49Z",
-                "open_issues": 205,
+                "last_commit": "2026-12-02T00:03:28Z",
+                "open_issues": 204,
                 "owner": "riscv",
                 "repo": "riscv-isa-manual",
-                "stars": 4907,
+                "stars": 4906,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -250,7 +250,7 @@
                 "open_issues": 27,
                 "owner": "wbenny",
                 "repo": "hvpp",
-                "stars": 1379,
+                "stars": 1380,
                 "topics": [
                   "ept",
                   "hypervisor",
@@ -352,7 +352,7 @@
                 "open_issues": 3,
                 "owner": "tandasat",
                 "repo": "MiniVisorPkg",
-                "stars": 766,
+                "stars": 767,
                 "topics": [
                   "hypervisor",
                   "kernel",
@@ -378,7 +378,7 @@
                 "open_issues": 0,
                 "owner": "Zero-Tang",
                 "repo": "NoirVisor",
-                "stars": 669,
+                "stars": 670,
                 "topics": [
                   "amd-v",
                   "hypervisor",
@@ -410,7 +410,7 @@
                 "open_issues": 0,
                 "owner": "tandasat",
                 "repo": "SimpleSvm",
-                "stars": 646,
+                "stars": 647,
                 "topics": [
                   "amd",
                   "driver",
@@ -470,7 +470,7 @@
                 "open_issues": 0,
                 "owner": "memN0ps",
                 "repo": "illusion-rs",
-                "stars": 415,
+                "stars": 416,
                 "topics": [
                   "blue-pill",
                   "bootkit",
@@ -787,11 +787,11 @@
                 "id": 107505869,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T16:58:50Z",
-                "open_issues": 171,
+                "last_commit": "2026-12-02T13:42:06Z",
+                "open_issues": 170,
                 "owner": "firecracker-microvm",
                 "repo": "firecracker",
-                "stars": 38292,
+                "stars": 38312,
                 "topics": [
                   "containers",
                   "minimalist",
@@ -818,11 +818,11 @@
                 "id": 184341774,
                 "language": "Rust",
                 "license": null,
-                "last_commit": "2026-11-30T22:37:22Z",
-                "open_issues": 204,
+                "last_commit": "2026-12-02T14:00:30Z",
+                "open_issues": 208,
                 "owner": "cloud-hypervisor",
                 "repo": "cloud-hypervisor",
-                "stars": 6601,
+                "stars": 6607,
                 "topics": [
                   "cloud-workloads",
                   "kvm",
@@ -865,8 +865,8 @@
                 "id": 765938063,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-12-01T01:03:24Z",
-                "open_issues": 410,
+                "last_commit": "2026-12-02T06:26:20Z",
+                "open_issues": 402,
                 "owner": "microsoft",
                 "repo": "openvmm",
                 "stars": 1986,
@@ -944,11 +944,11 @@
                 "id": 405863130,
                 "language": "Rust",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T02:30:22Z",
+                "last_commit": "2026-12-02T01:26:23Z",
                 "open_issues": 2,
                 "owner": "google",
                 "repo": "crosvm",
-                "stars": 1374,
+                "stars": 1375,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -1054,11 +1054,11 @@
                 "id": 233099706,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T13:13:49Z",
+                "last_commit": "2026-12-02T13:37:32Z",
                 "open_issues": 53,
                 "owner": "bao-project",
                 "repo": "bao-hypervisor",
-                "stars": 609,
+                "stars": 610,
                 "topics": [
                   "arm",
                   "armv8",
@@ -1126,11 +1126,11 @@
                 "id": 140960389,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T06:33:12Z",
-                "open_issues": 55,
+                "last_commit": "2026-12-01T20:19:53Z",
+                "open_issues": 50,
                 "owner": "hermit-os",
                 "repo": "uhyve",
-                "stars": 299,
+                "stars": 300,
                 "topics": [
                   "hermit",
                   "hypervisor",
@@ -1290,11 +1290,11 @@
                 "id": 131212638,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T02:49:36Z",
-                "open_issues": 1220,
+                "last_commit": "2026-12-02T10:20:40Z",
+                "open_issues": 1226,
                 "owner": "gvisor",
                 "repo": "gvisor",
-                "stars": 20167,
+                "stars": 20190,
                 "topics": [
                   "cncf",
                   "containers",
@@ -1320,11 +1320,11 @@
                 "id": 113404957,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:39:42Z",
-                "open_issues": 1236,
+                "last_commit": "2026-12-02T13:49:40Z",
+                "open_issues": 1233,
                 "owner": "kata-containers",
                 "repo": "kata-containers",
-                "stars": 9251,
+                "stars": 9260,
                 "topics": [
                   "containers",
                   "cri",
@@ -1356,10 +1356,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T11:10:56Z",
-                "open_issues": 123,
+                "open_issues": 131,
                 "owner": "libkrun",
                 "repo": "libkrun",
-                "stars": 2983,
+                "stars": 2990,
                 "topics": []
               },
               "first_seen": "2026-11-13T22:15:12.734Z"
@@ -1376,8 +1376,8 @@
                 "id": 1157363463,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T17:14:00Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T12:45:26Z",
+                "open_issues": 11,
                 "owner": "stacklok",
                 "repo": "go-microvm",
                 "stars": 35,
@@ -1414,7 +1414,7 @@
                 "open_issues": 34,
                 "owner": "HyperDbg",
                 "repo": "HyperDbg",
-                "stars": 4235,
+                "stars": 4237,
                 "topics": [
                   "anti-debug",
                   "anti-debugging",
@@ -1634,7 +1634,7 @@
                 "open_issues": 53,
                 "owner": "IntelLabs",
                 "repo": "kAFL",
-                "stars": 823,
+                "stars": 824,
                 "topics": [
                   "firmware",
                   "fuzzing",
@@ -1713,7 +1713,7 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-25T15:39:32Z",
-                "open_issues": 54,
+                "open_issues": 56,
                 "owner": "coconut-svsm",
                 "repo": "svsm",
                 "stars": 253,
@@ -1744,7 +1744,7 @@
                 "open_issues": 42,
                 "owner": "ayoubfaouzi",
                 "repo": "al-khaser",
-                "stars": 7203,
+                "stars": 7205,
                 "topics": [
                   "anti-analysis",
                   "anti-debugging",
@@ -1777,7 +1777,7 @@
                 "open_issues": 0,
                 "owner": "NotRequiem",
                 "repo": "VMAware",
-                "stars": 1535,
+                "stars": 1537,
                 "topics": [
                   "anti",
                   "anti-vm",
@@ -1826,8 +1826,8 @@
             "id": 237597984,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-29T17:52:19Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-02T13:35:46Z",
+            "open_issues": 0,
             "owner": "Corsinvest",
             "repo": "awesome-proxmox-ve",
             "stars": 1178,
@@ -1843,6 +1843,27 @@
               "proxmoxve",
               "resources"
             ]
+          },
+          "first_seen": "2026-11-13T22:15:12.734Z"
+        },
+        {
+          "node_type": "item",
+          "title": "awesome-sandbox",
+          "description": "Code sandboxing for AI, including microVM-based sandboxes.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Awesome Code Sandboxing for AI",
+            "homepage": null,
+            "id": 1018439406,
+            "language": null,
+            "license": null,
+            "last_commit": "2026-11-27T13:24:12Z",
+            "open_issues": 12,
+            "owner": "restyler",
+            "repo": "awesome-sandbox",
+            "stars": 621,
+            "topics": []
           },
           "first_seen": "2026-11-13T22:15:12.734Z"
         },
@@ -1871,27 +1892,6 @@
               "virtualbox",
               "vmware"
             ]
-          },
-          "first_seen": "2026-11-13T22:15:12.734Z"
-        },
-        {
-          "node_type": "item",
-          "title": "awesome-sandbox",
-          "description": "Code sandboxing for AI, including microVM-based sandboxes.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Awesome Code Sandboxing for AI",
-            "homepage": null,
-            "id": 1018439406,
-            "language": null,
-            "license": null,
-            "last_commit": "2026-11-27T13:24:12Z",
-            "open_issues": 10,
-            "owner": "restyler",
-            "repo": "awesome-sandbox",
-            "stars": 620,
-            "topics": []
           },
           "first_seen": "2026-11-13T22:15:12.734Z"
         },
@@ -1944,7 +1944,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:20:02.906Z",
+    "last_updated": "2026-12-02T14:10:36.981Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of resources about Virtualization",

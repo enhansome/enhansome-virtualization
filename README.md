@@ -81,7 +81,7 @@ Start in hypervisor security:
 
 ### Specifications
 
-* [RISC-V Instruction Set Manual](https://github.com/riscv/riscv-isa-manual) ⭐ 4,907 | 🐛 205 | 🌐 TeX | 📅 2026-11-29 - The privileged volume defines the hypervisor (H) extension.
+* [RISC-V Instruction Set Manual](https://github.com/riscv/riscv-isa-manual) ⭐ 4,906 | 🐛 204 | 🌐 TeX | 📅 2026-12-02 - The privileged volume defines the hypervisor (H) extension.
 * [VMCS Layout](https://github.com/ayoubfaouzi/cpu-internals/blob/main/VMCS-Layout.pdf) ⭐ 1,218 | 🐛 0 | 🌐 C | 📅 2026-10-16 - Every VMCS field and its encoding on a single page.
 * [VIRTIO specification](https://github.com/oasis-tcs/virtio-spec) ⭐ 307 | 🐛 65 | 🌐 TeX | 📅 2026-06-02 - OASIS standard for paravirtualized devices, implemented by every mainstream hypervisor.
 * [Intel 64 and IA-32 Architectures Software Developer's Manual](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) - The reference for VT-x; volume 3C covers VMX operation, the VMCS, VM entries and exits, and EPT.
@@ -174,13 +174,13 @@ Small enough to read in full. Many are no longer maintained and may not build on
 
 * [SimpleVisor](https://github.com/ionescu007/SimpleVisor) ⭐ 2,026 | 🐛 12 | 🌐 C | 📅 2024-05-08 - Alex Ionescu, 2016. Minimal VT-x hypervisor for Windows and UEFI, written to be read.
 * [HyperPlatform](https://github.com/tandasat/HyperPlatform) ⚠️ Archived - Satoshi Tanda, 2016. VT-x platform for Windows kernel monitoring. Archived.
-* [hvpp](https://github.com/wbenny/hvpp) ⭐ 1,379 | 🐛 27 | 🌐 C++ | 📅 2021-03-15 - Petr Beneš, 2018. VT-x hypervisor in modern C++ with EPT hooking examples. Unmaintained since 2021.
+* [hvpp](https://github.com/wbenny/hvpp) ⭐ 1,380 | 🐛 27 | 🌐 C++ | 📅 2021-03-15 - Petr Beneš, 2018. VT-x hypervisor in modern C++ with EPT hooking examples. Unmaintained since 2021.
 * [gbhv](https://github.com/Gbps/gbhv) ⭐ 1,003 | 🐛 12 | 🌐 C | 📅 2023-04-24 - Gbps, 2018. Heavily commented VT-x hypervisor with EPT hooking. Unmaintained since 2023.
 * [HyperBone](https://github.com/DarthTon/HyperBone) ⭐ 953 | 🐛 19 | 🌐 C | 📅 2019-10-18 - DarthTon, 2016. Minimal VT-x hypervisor with hooks. Unmaintained since 2019.
 * [ksm](https://github.com/asamy/ksm) ⭐ 870 | 🐛 12 | 🌐 C | 📅 2021-10-20 - Ahmed Samy, 2017. VT-x hypervisor for Windows and Linux using EPT, `#VE` and `VMFUNC`. Unmaintained since 2021.
-* [MiniVisorPkg](https://github.com/tandasat/MiniVisorPkg) ⭐ 766 | 🐛 3 | 🌐 C | 📅 2024-08-15 - Satoshi Tanda, 2020. VT-x hypervisor built as both a UEFI and a Windows driver.
-* [NoirVisor](https://github.com/Zero-Tang/NoirVisor) ⭐ 669 | 🐛 0 | 🌐 Rust | 📅 2026-11-22 - Zero Tang, 2018. Supports both VT-x and AMD-V, with nested virtualization.
-* [SimpleSvm](https://github.com/tandasat/SimpleSvm) ⭐ 646 | 🐛 0 | 🌐 C++ | 📅 2025-03-03 - Satoshi Tanda, 2017. The AMD SVM counterpart to SimpleVisor.
+* [MiniVisorPkg](https://github.com/tandasat/MiniVisorPkg) ⭐ 767 | 🐛 3 | 🌐 C | 📅 2024-08-15 - Satoshi Tanda, 2020. VT-x hypervisor built as both a UEFI and a Windows driver.
+* [NoirVisor](https://github.com/Zero-Tang/NoirVisor) ⭐ 670 | 🐛 0 | 🌐 Rust | 📅 2026-11-22 - Zero Tang, 2018. Supports both VT-x and AMD-V, with nested virtualization.
+* [SimpleSvm](https://github.com/tandasat/SimpleSvm) ⭐ 647 | 🐛 0 | 🌐 C++ | 📅 2025-03-03 - Satoshi Tanda, 2017. The AMD SVM counterpart to SimpleVisor.
 * [kHypervisor](https://github.com/KelvinMsft/kHypervisor) ⭐ 465 | 🐛 2 | 🌐 C++ | 📅 2021-11-29 - Kelvin Chan, 2016. Nested VMM built on HyperPlatform. Unmaintained since 2021.
 * [illusion-rs](https://github.com/memN0ps/illusion-rs) ⚠️ Archived - UEFI blue-pill hypervisor in Rust with EPT hooks, by memN0ps. Archived.
 * [matrix-rs](https://github.com/memN0ps/matrix-rs) ⚠️ Archived - Windows kernel blue-pill hypervisor in Rust, by memN0ps. Archived.
@@ -203,20 +203,20 @@ Small enough to read in full. Many are no longer maintained and may not build on
 
 ### Production VMMs and research hypervisors
 
-* [Firecracker](https://github.com/firecracker-microvm/firecracker) ⭐ 38,292 | 🐛 171 | 🌐 Rust | 📅 2026-11-30 - AWS, 2018. Minimal KVM-based VMM in Rust behind Lambda and Fargate.
-* [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) ⭐ 6,601 | 🐛 204 | 🌐 Rust | 📅 2026-11-30 - 2019. Rust VMM for cloud workloads on KVM and Microsoft Hypervisor.
+* [Firecracker](https://github.com/firecracker-microvm/firecracker) ⭐ 38,312 | 🐛 170 | 🌐 Rust | 📅 2026-12-02 - AWS, 2018. Minimal KVM-based VMM in Rust behind Lambda and Fargate.
+* [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) ⭐ 6,607 | 🐛 208 | 🌐 Rust | 📅 2026-12-02 - 2019. Rust VMM for cloud workloads on KVM and Microsoft Hypervisor.
 * [Intel HAXM](https://github.com/intel/haxm) ⚠️ Archived - Intel, 2017. VT-x accelerator for QEMU on Windows and macOS. Archived.
-* [OpenVMM](https://github.com/microsoft/openvmm) ⭐ 1,986 | 🐛 410 | 🌐 Rust | 📅 2026-12-01 - Microsoft, 2024. Rust VMM that also runs as OpenHCL, the paravisor used for Azure confidential VMs.
+* [OpenVMM](https://github.com/microsoft/openvmm) ⭐ 1,986 | 🐛 402 | 🌐 Rust | 📅 2026-12-02 - Microsoft, 2024. Rust VMM that also runs as OpenHCL, the paravisor used for Azure confidential VMs.
 * [Jailhouse](https://github.com/siemens/jailhouse) ⭐ 1,979 | 🐛 0 | 🌐 C | 📅 2024-05-18 - Siemens, 2013. Linux-based static partitioning hypervisor. No commits since 2024.
 * [Bareflank](https://github.com/Bareflank/hypervisor) ⭐ 1,530 | 🐛 8 | 🌐 C++ | 📅 2024-08-14 - Assured Information Security, 2015. SDK for building custom hypervisors. No commits since 2024.
-* [crosvm](https://github.com/google/crosvm) ⭐ 1,374 | 🐛 2 | 🌐 Rust | 📅 2026-12-01 - Google, 2017. The ChromeOS and Android VMM, where the Rust VMM ecosystem started.
+* [crosvm](https://github.com/google/crosvm) ⭐ 1,375 | 🐛 2 | 🌐 Rust | 📅 2026-12-02 - Google, 2017. The ChromeOS and Android VMM, where the Rust VMM ecosystem started.
 * [ACRN](https://github.com/projectacrn/acrn-hypervisor) ⭐ 1,300 | 🐛 357 | 🌐 C | 📅 2026-04-06 - Intel, 2018. Type-1 hypervisor for embedded and IoT devices.
 * [NEMU](https://github.com/intel/nemu) ⚠️ Archived - Intel, 2018. Stripped-down QEMU fork, superseded by Cloud Hypervisor. Archived.
 * [Xvisor](https://github.com/xvisor/xvisor) ⭐ 628 | 🐛 47 | 🌐 C | 📅 2026-10-01 - 2010. Monolithic type-1 hypervisor for Arm, RISC-V and x86.
 * [rust-vmm](https://github.com/rust-vmm/community) ⭐ 618 | 🐛 47 | 📅 2026-07-21 - 2018. Shared Rust crates (KVM bindings, virtio, guest memory) used by the three VMMs above.
-* [Bao](https://github.com/bao-project/bao-hypervisor) ⭐ 609 | 🐛 53 | 🌐 C | 📅 2026-11-28 - 2020. Static partitioning hypervisor for Arm and RISC-V mixed-criticality systems.
+* [Bao](https://github.com/bao-project/bao-hypervisor) ⭐ 610 | 🐛 53 | 🌐 C | 📅 2026-12-02 - 2020. Static partitioning hypervisor for Arm and RISC-V mixed-criticality systems.
 * [NOVA](https://github.com/udosteinberg/NOVA) ⭐ 482 | 🐛 1 | 🌐 C++ | 📅 2026-10-29 - Udo Steinberg, 2010. Microhypervisor with a small trusted computing base for x86 and Arm.
-* [uhyve](https://github.com/hermit-os/uhyve) ⭐ 299 | 🐛 55 | 🌐 Rust | 📅 2026-12-01 - 2019. Minimal hypervisor for the Hermit unikernel.
+* [uhyve](https://github.com/hermit-os/uhyve) ⭐ 300 | 🐛 50 | 🌐 Rust | 📅 2026-12-01 - 2019. Minimal hypervisor for the Hermit unikernel.
 * [MicroV](https://github.com/Bareflank/MicroV) ⭐ 289 | 🐛 16 | 🌐 C++ | 📅 2024-08-22 - Assured Information Security, 2020. Micro-VM hypervisor built on Bareflank. No commits since 2024.
 * [napoca](https://github.com/bitdefender/napoca) ⚠️ Archived - Bitdefender, 2020. Type-1 hypervisor designed to host memory introspection. Archived.
 * [BitVisor](https://www.bitvisor.org/) - University of Tsukuba, 2008. Thin hypervisor that mediates I/O for a single guest. ([GitHub mirror](https://github.com/matsu/bitvisor) ⭐ 101 | 🐛 4 | 🌐 C | 📅 2026-10-07)
@@ -229,10 +229,10 @@ Small enough to read in full. Many are no longer maintained and may not build on
 
 Projects that put a virtualization boundary around containers and single processes. Firecracker, Cloud Hypervisor and crosvm, listed above, are the VMMs most of them build on.
 
-* [gVisor](https://github.com/google/gvisor) ⭐ 20,167 | 🐛 1,220 | 🌐 Go | 📅 2026-12-01 - Google, 2018. Application kernel that intercepts container system calls in user space, with an optional KVM platform; a sandbox, not a hypervisor.
-* [Kata Containers](https://github.com/kata-containers/kata-containers) ⭐ 9,251 | 🐛 1,236 | 🌐 Rust | 📅 2026-11-30 - 2017. Container runtime that runs each pod inside its own lightweight VM.
-* [libkrun](https://github.com/libkrun/libkrun) ⭐ 2,983 | 🐛 123 | 🌐 Rust | 📅 2026-11-30 - 2020. Library that embeds a minimal KVM or Hypervisor.framework VMM in a process, used by `crun` and Podman.
-* [go-microvm](https://github.com/stacklok/go-microvm) ⭐ 35 | 🐛 8 | 🌐 Go | 📅 2026-11-28 - Stacklok, 2026. Go framework that runs OCI container images as microVMs through libkrun.
+* [gVisor](https://github.com/google/gvisor) ⭐ 20,190 | 🐛 1,226 | 🌐 Go | 📅 2026-12-02 - Google, 2018. Application kernel that intercepts container system calls in user space, with an optional KVM platform; a sandbox, not a hypervisor.
+* [Kata Containers](https://github.com/kata-containers/kata-containers) ⭐ 9,260 | 🐛 1,233 | 🌐 Rust | 📅 2026-12-02 - 2017. Container runtime that runs each pod inside its own lightweight VM.
+* [libkrun](https://github.com/libkrun/libkrun) ⭐ 2,990 | 🐛 131 | 🌐 Rust | 📅 2026-11-30 - 2020. Library that embeds a minimal KVM or Hypervisor.framework VMM in a process, used by `crun` and Podman.
+* [go-microvm](https://github.com/stacklok/go-microvm) ⭐ 35 | 🐛 11 | 🌐 Go | 📅 2026-12-02 - Stacklok, 2026. Go framework that runs OCI container images as microVMs through libkrun.
 * [My VM is Lighter (and Safer) than your Container](https://doi.org/10.1145/3132747.3132763) - Manco et al., SOSP 2017. Shows that VMs can boot in milliseconds once the toolstack and guest are trimmed.
 * [microvm machine type](https://www.qemu.org/docs/master/system/i386/microvm.html) - QEMU. Minimal x86 machine model with virtio-mmio devices and no PCI, inspired by Firecracker.
 
@@ -240,7 +240,7 @@ Projects that put a virtualization boundary around containers and single process
 
 ### Tools
 
-* [HyperDbg](https://github.com/HyperDbg/HyperDbg) ⭐ 4,235 | 🐛 34 | 🌐 C | 📅 2026-11-30 - Hypervisor-based kernel and user-mode debugger for Windows with EPT hooks and scripting.
+* [HyperDbg](https://github.com/HyperDbg/HyperDbg) ⭐ 4,237 | 🐛 34 | 🌐 C | 📅 2026-11-30 - Hypervisor-based kernel and user-mode debugger for Windows with EPT hooks and scripting.
 * [LibVMI](https://github.com/libvmi/libvmi) ⭐ 781 | 🐛 104 | 🌐 C | 📅 2026-10-22 - The reference VMI library: read and write guest memory and receive hardware events on Xen and KVM.
 * [HVMI](https://github.com/bitdefender/hvmi) ⚠️ Archived - Bitdefender's commercial introspection engine, open-sourced in 2020. Archived.
 * [KVM-VMI](https://github.com/KVM-VMI/kvm-vmi) ⭐ 382 | 🐛 37 | 🌐 Jinja | 📅 2026-10-26 - KVM and QEMU patches that add an introspection API, with setup instructions.
@@ -326,7 +326,7 @@ Projects that put a virtualization boundary around containers and single process
 ### Fuzzing
 
 * [Growing Hypervisor 0day with Hyperseed](https://github.com/microsoft/MSRC-Security-Research/blob/master/presentations/2019_02_OffensiveCon/2019_02%20-%20OffensiveCon%20-%20Growing%20Hypervisor%200day%20with%20Hyperseed.pdf) ⭐ 1,395 | 🐛 13 | 🌐 Python | 📅 2024-08-08 - King and Denbow, OffensiveCon 2019. Microsoft's internal hypercall fuzzer and the bugs it found.
-* [kAFL](https://github.com/IntelLabs/kAFL) ⭐ 823 | 🐛 53 | 🌐 Makefile | 📅 2026-06-19 - Coverage-guided fuzzer for kernels, firmware and hypervisors using Intel PT and VM snapshots.
+* [kAFL](https://github.com/IntelLabs/kAFL) ⭐ 824 | 🐛 53 | 🌐 Makefile | 📅 2026-06-19 - Coverage-guided fuzzer for kernels, firmware and hypervisors using Intel PT and VM snapshots.
 * [hAFL1](https://github.com/SB-GC-Labs/hAFL1) ⭐ 142 | 🐛 1 | 🌐 Python | 📅 2021-08-03 - Hadar and Harpaz, 2021. kAFL-based fuzzer for Hyper-V's vmswitch that found CVE-2021-28476. Unmaintained since 2021.
 * [ViDeZZo](https://github.com/HexHive/ViDeZZo) ⭐ 41 | 🐛 3 | 🌐 C | 📅 2026-04-08 - Liu et al., IEEE S\&P 2023. Virtual device fuzzing that models dependencies between messages.
 * [Hyper-Cube: High-Dimensional Hypervisor Fuzzing](https://www.ndss-symposium.org/ndss-paper/hyper-cube-high-dimensional-hypervisor-fuzzing/) - Schumilo et al., NDSS 2020. A custom guest OS that fuzzes every hypervisor interface at once.
@@ -339,7 +339,7 @@ Projects that put a virtualization boundary around containers and single process
 
 ### Confidential VMs
 
-* [COCONUT-SVSM](https://github.com/coconut-svsm/svsm) ⭐ 253 | 🐛 54 | 🌐 Rust | 📅 2026-11-25 - Secure VM Service Module in Rust, running at the most privileged level inside an SEV-SNP guest.
+* [COCONUT-SVSM](https://github.com/coconut-svsm/svsm) ⭐ 253 | 🐛 56 | 🌐 Rust | 📅 2026-11-25 - Secure VM Service Module in Rust, running at the most privileged level inside an SEV-SNP guest.
 * [AMD Secure Encrypted Virtualization](https://www.amd.com/en/developer/sev.html) - Specifications and white papers for SEV, SEV-ES and SEV-SNP.
 * [Intel Trust Domain Extensions](https://www.intel.com/content/www/us/en/developer/tools/trust-domain-extensions/overview.html) - Specifications and documentation for TDX.
 * [Arm Confidential Compute Architecture](https://www.arm.com/architecture/security-features/arm-confidential-compute-architecture) - Specifications for realms, the RMM and the Realm Management Extension.
@@ -350,20 +350,20 @@ Projects that put a virtualization boundary around containers and single process
 
 ### VM detection and malware analysis
 
-* [al-khaser](https://github.com/ayoubfaouzi/al-khaser) ⭐ 7,203 | 🐛 42 | 🌐 C++ | 📅 2026-11-11 - Proof-of-concept collection of the anti-VM, anti-debug and anti-sandbox tricks used by malware.
-* [VMAware](https://github.com/NotRequiem/VMAware) ⭐ 1,535 | 🐛 0 | 🌐 C++ | 📅 2026-12-01 - C++ library and tool implementing a large catalogue of VM detection techniques.
+* [al-khaser](https://github.com/ayoubfaouzi/al-khaser) ⭐ 7,205 | 🐛 42 | 🌐 C++ | 📅 2026-11-11 - Proof-of-concept collection of the anti-VM, anti-debug and anti-sandbox tricks used by malware.
+* [VMAware](https://github.com/NotRequiem/VMAware) ⭐ 1,537 | 🐛 0 | 🌐 C++ | 📅 2026-12-01 - C++ library and tool implementing a large catalogue of VM detection techniques.
 * [Reverse Engineering By Crayon: Hypervisor Based Malware Analysis and Visualization](https://www.youtube.com/watch?v=i3I8wtrjYY4) - Quist and Liebrock, DEF CON 17, 2009. Tracing malware from a modified hypervisor.
 * [Hypervisors In Ur Toolbox: Monitoring N Controlling System Events With HyperPlatform](https://www.youtube.com/watch?v=oSkP5k0Bkgk) - Satoshi Tanda, Nullcon 2017. Using a thin hypervisor as a malware analysis tool.
 * [How to hide a hook: A hypervisor for rootkits](http://phrack.org/issues/69/15.html#article) - Phrack 69, 2016. Hiding kernel hooks with split EPT views.
 
 ## Related lists
 
-* [awesome-proxmox-ve](https://github.com/Corsinvest/awesome-proxmox-ve) ⭐ 1,178 | 🐛 1 | 📅 2026-11-29 - Proxmox VE documentation and tools.
+* [awesome-proxmox-ve](https://github.com/Corsinvest/awesome-proxmox-ve) ⭐ 1,178 | 🐛 0 | 📅 2026-12-02 - Proxmox VE documentation and tools.
+* [awesome-sandbox](https://github.com/restyler/awesome-sandbox) ⭐ 621 | 🐛 12 | 📅 2026-11-27 - Code sandboxing for AI, including microVM-based sandboxes.
 * [awesome-vm-escape](https://github.com/winmin/awesome-vm-escape) ⭐ 620 | 🐛 0 | 📅 2026-03-18 - VM and QEMU escape exploits and write-ups.
-* [awesome-sandbox](https://github.com/restyler/awesome-sandbox) ⭐ 620 | 🐛 10 | 📅 2026-11-27 - Code sandboxing for AI, including microVM-based sandboxes.
 * [awesome-hyper-v-exploitation](https://github.com/shogunlab/awesome-hyper-v-exploitation) ⭐ 481 | 🐛 0 | 📅 2025-04-11 - Hyper-V exploitation, fuzzing and vulnerability research.
 * [awesome-confidential-computing](https://github.com/bpradipt/awesome-confidential-computing) ⭐ 36 | 🐛 2 | 📅 2026-11-26 - Confidential computing projects, attestation and the wider ecosystem.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
